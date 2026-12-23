@@ -14,20 +14,20 @@ A importing addon for FreeCAD
 
 ## Installation
 
-- first, clone the repository
+> [!WARNING]
+> make sure that your version of Freecad is the latest, which is v.26.3
 
-```bash
-git clone https://github.com/JudasLilith/lupin4.git
-```
-
-- Next, change to your directory
-
-```bash
-cd ./lupin4
-```
+- first, download the install file from the releases pages.
+- Next, change to your directory and change the bin to an executable.
 
 ```bash
 chmod +x ./install.sh
+```
+
+- run the file, and it will pull a repo inside the mod folder.
+
+```bash
+./install.sh
 ```
 
 ### Manual Installation

@@ -17,5 +17,9 @@ else
 
 fi
 
+git clone "https://github.com/JudasLilith/lupin4.git"
+
+cd "./lupin4"
+
 cp -r "$(pwd)/freecad/lupin4" "$directory/lupin4"
-echo "yeah, the plugin is installed now, just made a copy to that directory"
+echo "yeah, the plugin is installed now, just made a git clone to that directory"
