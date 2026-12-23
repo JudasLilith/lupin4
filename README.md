@@ -1,5 +1,4 @@
-![lupinimage](images/lupinNormalinverted.png )
-
+![lupinimage](images/lupinNormalinverted.png)
 
 # lupin4
 
@@ -13,31 +12,49 @@ A importing addon for FreeCAD
   everything from GrabCAD and paste them down to the project directory. And, I thought maybe I'd learn some of the Qt framework due to its
   high usage in the CAD industry. So, I decided to slim out the process into 3 steps: initialize where you'd like the files to be saved, which is stored in the FreeCAD.config file; open up a dedicated PyQt browser to save all the files, and then import all of the saved files onto the current working document.
 
-### Installation
+## Installation
+
+- first, clone the repository
+
+```bash
+git clone https://github.com/JudasLilith/lupin4.git
+```
+
+- Next, change to your directory
+
+```bash
+cd ./lupin4
+```
+
+```bash
+chmod +x ./install.sh
+```
+
+### Manual Installation
 
 > [!WARNING]
 > this is made for a linux environment, so make sure that the freecad addon folder could be found at
 >
 > ```
-> ~/.local/share/FreeCAD/Mod
+> ~/.local/share/FreeCAD/v26-3/Mod/
 > ```
 
 - first, clone the repo to someplace you'd feel comfortable.
 
-```
+```bash
 git clone https://github.com/JudasLilith/lupin4.git
 ```
 
 - Then, `cd` into the `freecad/lupin` folder of your just cloned folder
 
-```
+```bash
   cd freecad/lupin
 ```
 
 - next, make a symlink to the Mod folder for FreeCAD, which would look like this:
 
-```
-ln -s ./ ~/.local/share/FreeCAD/Mod/lupin4
+```bash
+ln -s ./ ~/.local/share/FreeCAD/v26-3/Mod/lupin4
 ```
 
 - reload FreeCAD to refresh, and see if it exists on the bench.

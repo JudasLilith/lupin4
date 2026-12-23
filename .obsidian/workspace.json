@@ -79,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -190,7 +189,7 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "d68d3007edef5ddc",
+  "active": "98372ea51aaeae3b",
   "lastOpenFiles": [
     "package.xml~",
     "images/swappy-20260927-212855.png",
